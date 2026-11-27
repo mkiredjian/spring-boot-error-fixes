@@ -1,0 +1,21 @@
+# Spring Boot Error Fixes
+
+Real Spring Boot / Java errors, reproduced and fixed — one folder per video.
+Every example is a small, runnable Maven project (Java 21, Spring Boot 3.5).
+
+| # | Error | Folder | Video |
+|---|---|---|---|
+| 01 | Failed to configure a DataSource: 'url' attribute is not specified | [01-datasource-url](01-datasource-url) | <YOUTUBE_LINK> |
+| 02 | Communications link failure (Spring Boot → MySQL) | coming soon | |
+
+## Requirements
+- Java 21+
+- Maven 3.9+ (or open any module in IntelliJ IDEA)
+- Docker (only for examples that need MySQL): `docker compose up -d`
+
+## Build everything
+```bash
+mvn -q package -DskipTests
+```
+
+Found a different cause for one of these errors? Open an issue — it may become the next video.
