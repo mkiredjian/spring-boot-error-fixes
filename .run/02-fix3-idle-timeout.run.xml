@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="02 fix3-idle-timeout (needs MySQL)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.example.demo.DemoApplication" />
+    <module name="communications-link-fix3-idle-timeout" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

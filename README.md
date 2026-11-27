@@ -13,6 +13,11 @@ Every example is a small, runnable Maven project (Java 21, Spring Boot 3.5).
 - Maven 3.9+ (or open any module in IntelliJ IDEA)
 - Docker (only for examples that need MySQL): `docker compose up -d`
 
+## Run from IntelliJ
+Every module's main class is `com.example.demo.DemoApplication`, so use the shared run
+configurations in the Run dropdown (top right): **01 broken**, **01 fix3-exclude**, **02 fix1-mysql-running** …
+They come from the `.run/` folder and point at the right module.
+
 ## Build everything
 ```bash
 mvn -q package -DskipTests
