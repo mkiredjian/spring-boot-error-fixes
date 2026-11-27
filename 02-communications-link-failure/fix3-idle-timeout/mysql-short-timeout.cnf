@@ -1,0 +1,5 @@
+# Optional: reproduce the problem faster by giving MySQL a short idle timeout.
+# docker run ... -v ./mysql-short-timeout.cnf:/etc/mysql/conf.d/short-timeout.cnf mysql:8.4
+[mysqld]
+wait_timeout=600
+interactive_timeout=600

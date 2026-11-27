@@ -14,5 +14,8 @@
         <module>01-datasource-url/fix1-properties</module>
         <module>01-datasource-url/fix2-profile</module>
         <module>01-datasource-url/fix3-exclude</module>
+        <module>02-communications-link-failure/fix1-mysql-running</module>
+        <module>02-communications-link-failure/fix2-docker-hostname</module>
+        <module>02-communications-link-failure/fix3-idle-timeout</module>
     </modules>
 </project>
