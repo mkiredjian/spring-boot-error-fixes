@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="03 fix3-transactional-dto" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.example.demo.DemoApplication" />
+    <module name="lazy-init-fix3-transactional-dto" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -17,5 +17,9 @@
         <module>02-communications-link-failure/fix1-mysql-running</module>
         <module>02-communications-link-failure/fix2-docker-hostname</module>
         <module>02-communications-link-failure/fix3-idle-timeout</module>
+        <module>03-lazy-initialization/broken</module>
+        <module>03-lazy-initialization/fix1-join-fetch</module>
+        <module>03-lazy-initialization/fix2-entity-graph</module>
+        <module>03-lazy-initialization/fix3-transactional-dto</module>
     </modules>
 </project>

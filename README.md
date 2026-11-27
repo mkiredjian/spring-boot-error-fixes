@@ -7,11 +7,12 @@ Every example is a small, runnable Maven project (Java 21, Spring Boot 3.5).
 |---|---|---|---|
 | 01 | Failed to configure a DataSource: 'url' attribute is not specified | [01-datasource-url](01-datasource-url) | [▶ Watch](https://youtu.be/OGzRDg5BtM8) |
 | 02 | Communications link failure (Spring Boot → MySQL) | [02-communications-link-failure](02-communications-link-failure) | [▶ Watch](https://youtu.be/eaDuLNSuWXU) |
+| 03 | LazyInitializationException: could not initialize proxy - no Session | [03-lazy-initialization](03-lazy-initialization) | coming soon |
 
 ## Requirements
 - Java 21+
 - Maven 3.9+ (or open any module in IntelliJ IDEA)
-- Docker (only for examples that need MySQL): `docker compose up -d`
+- Docker (only for examples that need MySQL — 03 uses in-memory H2): `docker compose up -d`
 
 ## Run from IntelliJ
 Every module's main class is `com.example.demo.DemoApplication`, so use the shared run
