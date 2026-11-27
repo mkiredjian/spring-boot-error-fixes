@@ -5,7 +5,7 @@ Every example is a small, runnable Maven project (Java 21, Spring Boot 3.5).
 
 | # | Error | Folder | Video |
 |---|---|---|---|
-| 01 | Failed to configure a DataSource: 'url' attribute is not specified | [01-datasource-url](01-datasource-url) | <YOUTUBE_LINK> |
+| 01 | Failed to configure a DataSource: 'url' attribute is not specified | [01-datasource-url](01-datasource-url) | [▶ Watch](https://youtu.be/OGzRDg5BtM8) |
 | 02 | Communications link failure (Spring Boot → MySQL) | coming soon | |
 
 ## Requirements
