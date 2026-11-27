@@ -1,6 +1,6 @@
 # 02 — "Communications link failure" (Spring Boot → MySQL)
 
-▶ Video: coming soon
+▶ Video: [Watch on YouTube](https://youtu.be/eaDuLNSuWXU)
 
 ```
 com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
