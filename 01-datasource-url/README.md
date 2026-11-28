@@ -1,6 +1,6 @@
 # 01 — "Failed to configure a DataSource: 'url' attribute is not specified"
 
-▶ Video: [Watch on YouTube](https://youtu.be/OGzRDg5BtM8)
+▶ Video: [Watch on YouTube](https://youtu.be/N6MP1KV9Hg8)
 
 ```
 ***************************

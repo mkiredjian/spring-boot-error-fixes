@@ -1,6 +1,6 @@
 # 03 — LazyInitializationException: could not initialize proxy - no Session
 
-▶ Video: [Watch on YouTube](https://youtu.be/CwjSpKly5_Q)
+▶ Video: [Watch on YouTube](https://youtu.be/2Nq1QmSagDQ)
 
 ```
 org.hibernate.LazyInitializationException: failed to lazily initialize a collection of role:
