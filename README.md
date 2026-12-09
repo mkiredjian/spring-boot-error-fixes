@@ -8,7 +8,7 @@ Every example is a small, runnable Maven project (Java 21, Spring Boot 3.5).
 | 01 | Failed to configure a DataSource: 'url' attribute is not specified | [01-datasource-url](01-datasource-url) | [▶ Watch](https://youtu.be/N6MP1KV9Hg8) |
 | 02 | Communications link failure (Spring Boot → MySQL) | [02-communications-link-failure](02-communications-link-failure) | [▶ Watch](https://youtu.be/Erx4R84lOHc) |
 | 03 | LazyInitializationException: could not initialize proxy - no Session | [03-lazy-initialization](03-lazy-initialization) | [▶ Watch](https://youtu.be/2Nq1QmSagDQ) |
-| 04 | N+1 query problem (Spring Data JPA): 101 queries → 1 | [04-n-plus-one](04-n-plus-one) | Coming Mon 14 Dec |
+| 04 | N+1 query problem (Spring Data JPA): 101 queries → 1 | [04-n-plus-one](04-n-plus-one) | [▶ Watch](https://youtu.be/db3iEFrPy4g) |
 
 ## Requirements
 - Java 21+

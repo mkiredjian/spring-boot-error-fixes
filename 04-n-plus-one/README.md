@@ -1,6 +1,6 @@
 # 04 — The N+1 query problem in Spring Data JPA (101 queries → 1)
 
-▶ Video: coming Mon 14 Dec on [Spring Fix](https://www.youtube.com/@SpringFix)
+▶ Video: [Watch on YouTube](https://youtu.be/db3iEFrPy4g) (public Mon 14 Dec)
 
 `GET /authors` returns 100 authors with their books. The broken version runs **101 SQL queries**:
 
