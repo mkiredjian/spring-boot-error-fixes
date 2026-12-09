@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="04 fix2-batch-size" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.example.demo.DemoApplication" />
+    <module name="n-plus-one-fix2-batch-size" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

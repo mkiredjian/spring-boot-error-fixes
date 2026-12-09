@@ -21,5 +21,9 @@
         <module>03-lazy-initialization/fix1-join-fetch</module>
         <module>03-lazy-initialization/fix2-entity-graph</module>
         <module>03-lazy-initialization/fix3-transactional-dto</module>
+        <module>04-n-plus-one/broken</module>
+        <module>04-n-plus-one/fix1-entity-graph</module>
+        <module>04-n-plus-one/fix2-batch-size</module>
+        <module>04-n-plus-one/fix3-dto-projection</module>
     </modules>
 </project>

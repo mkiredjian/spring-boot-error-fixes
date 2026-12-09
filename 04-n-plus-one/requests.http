@@ -1,0 +1,4 @@
+### All authors with their books  (start one of the 04 run configurations first)
+### Then count the "select ... from book" lines in the Run console.
+GET http://localhost:8080/authors
+Accept: application/json
