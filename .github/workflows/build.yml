@@ -21,6 +21,9 @@ jobs:
           - 04-n-plus-one/fix1-entity-graph
           - 04-n-plus-one/fix2-batch-size
           - 04-n-plus-one/fix3-dto-projection
+          - 05-circular-dependency/broken
+          - 05-circular-dependency/fix1-lazy
+          - 05-circular-dependency/fix2-extract-service
     name: ${{ matrix.module }}
     steps:
       - uses: actions/checkout@v4
