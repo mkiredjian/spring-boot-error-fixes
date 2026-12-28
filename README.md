@@ -9,11 +9,12 @@ Every example is a small, runnable Maven project (Java 21, Spring Boot 3.5).
 | 02 | Communications link failure (Spring Boot → MySQL) | [02-communications-link-failure](02-communications-link-failure) | [▶ Watch](https://youtu.be/Erx4R84lOHc) |
 | 03 | LazyInitializationException: could not initialize proxy - no Session | [03-lazy-initialization](03-lazy-initialization) | [▶ Watch](https://youtu.be/2Nq1QmSagDQ) |
 | 04 | N+1 query problem (Spring Data JPA): 101 queries → 1 | [04-n-plus-one](04-n-plus-one) | [▶ Watch](https://youtu.be/db3iEFrPy4g) |
+| 05 | Circular dependency: the dependencies of some of the beans form a cycle | [05-circular-dependency](05-circular-dependency) | [▶ Short](https://youtube.com/shorts/SvckK2KGDmA) |
 
 ## Requirements
 - Java 21+
 - Maven 3.9+ (or open any module in IntelliJ IDEA)
-- Docker (only for examples that need MySQL — 03 and 04 use in-memory H2): `docker compose up -d`
+- Docker (only for examples that need MySQL — 03 and 04 use in-memory H2, 05 needs no database): `docker compose up -d`
 
 ## Run from IntelliJ
 Every module's main class is `com.example.demo.DemoApplication`, so use the shared run

@@ -25,5 +25,8 @@
         <module>04-n-plus-one/fix1-entity-graph</module>
         <module>04-n-plus-one/fix2-batch-size</module>
         <module>04-n-plus-one/fix3-dto-projection</module>
+        <module>05-circular-dependency/broken</module>
+        <module>05-circular-dependency/fix1-lazy</module>
+        <module>05-circular-dependency/fix2-extract-service</module>
     </modules>
 </project>

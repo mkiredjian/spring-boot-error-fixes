@@ -1,0 +1,7 @@
+### Check out an order  (start 05 fix1-lazy or 05 fix2-extract-service first)
+POST http://localhost:8080/orders/1/checkout
+Accept: application/json
+
+### Read its status
+GET http://localhost:8080/orders/1
+Accept: application/json
