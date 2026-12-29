@@ -10,6 +10,7 @@ Every example is a small, runnable Maven project (Java 21, Spring Boot 3.5).
 | 03 | LazyInitializationException: could not initialize proxy - no Session | [03-lazy-initialization](03-lazy-initialization) | [▶ Watch](https://youtu.be/2Nq1QmSagDQ) |
 | 04 | N+1 query problem (Spring Data JPA): 101 queries → 1 | [04-n-plus-one](04-n-plus-one) | [▶ Watch](https://youtu.be/db3iEFrPy4g) |
 | 05 | Circular dependency: the dependencies of some of the beans form a cycle | [05-circular-dependency](05-circular-dependency) | [▶ Short](https://youtube.com/shorts/SvckK2KGDmA) |
+| 07 | Spring Boot + MySQL with Docker (setup) | [07-mysql-docker](07-mysql-docker) | coming soon |
 
 ## Requirements
 - Java 21+
