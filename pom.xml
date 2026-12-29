@@ -28,5 +28,7 @@
         <module>05-circular-dependency/broken</module>
         <module>05-circular-dependency/fix1-lazy</module>
         <module>05-circular-dependency/fix2-extract-service</module>
+        <module>07-mysql-docker/manual</module>
+        <module>07-mysql-docker/auto-start</module>
     </modules>
 </project>
