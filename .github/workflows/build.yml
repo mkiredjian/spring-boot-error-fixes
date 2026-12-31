@@ -24,6 +24,9 @@ jobs:
           - 05-circular-dependency/broken
           - 05-circular-dependency/fix1-lazy
           - 05-circular-dependency/fix2-extract-service
+          - 06-transactional-self-invocation/broken
+          - 06-transactional-self-invocation/fix1-separate-bean
+          - 06-transactional-self-invocation/fix2-outer-method
     name: ${{ matrix.module }}
     steps:
       - uses: actions/checkout@v4
