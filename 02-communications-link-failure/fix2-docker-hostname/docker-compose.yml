@@ -8,7 +8,9 @@ services:
       MYSQL_PASSWORD: demo
       MYSQL_ROOT_PASSWORD: root
     healthcheck:
-      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
+      # 127.0.0.1 forces TCP. "localhost" uses the socket, which already answers during MySQL's
+      # first-time setup, before port 3306 is open.
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-proot"]
       interval: 5s
       retries: 10
 
