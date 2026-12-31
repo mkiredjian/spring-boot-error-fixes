@@ -7,7 +7,22 @@ on:
   workflow_dispatch:
 
 jobs:
+  # 01, 02 and 07 need MySQL to run, so they have no tests: at least check that they compile.
+  compile-all:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - run: mvn -B -ntp package -DskipTests
+
   test:
+    # Runs after compile-all has filled the Maven cache. Without it, all jobs download from
+    # Maven Central at once and some fail with "429 Too Many Requests".
+    needs: compile-all
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -24,10 +39,13 @@ jobs:
           - 05-circular-dependency/broken
           - 05-circular-dependency/fix1-lazy
           - 05-circular-dependency/fix2-extract-service
+          - 06-transactional-self-invocation/broken
+          - 06-transactional-self-invocation/fix1-separate-bean
+          - 06-transactional-self-invocation/fix2-outer-method
     name: ${{ matrix.module }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '21'

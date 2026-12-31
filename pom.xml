@@ -28,6 +28,9 @@
         <module>05-circular-dependency/broken</module>
         <module>05-circular-dependency/fix1-lazy</module>
         <module>05-circular-dependency/fix2-extract-service</module>
+        <module>06-transactional-self-invocation/broken</module>
+        <module>06-transactional-self-invocation/fix1-separate-bean</module>
+        <module>06-transactional-self-invocation/fix2-outer-method</module>
         <module>07-mysql-docker/manual</module>
         <module>07-mysql-docker/auto-start</module>
     </modules>
